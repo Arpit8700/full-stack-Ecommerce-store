@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ecommerce App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🛒 My Store</h1>
+
+    <!-- LOGIN -->
+    <div id="login">
+        <h2>Login</h2>
+        <input type="text" id="username" placeholder="Username"><br>
+        <input type="password" id="password" placeholder="Password"><br>
+        <button onclick="login()">Login</button>
+    </div>
+
+    <!-- PRODUCTS -->
+    <div id="products">
+        <h2>Products</h2>
+        <button onclick="getProducts()">Load Products</button>
+        <ul id="productList"></ul>
+    </div>
+
+    <div id="productDetails"></div>
+
+    <h2>Cart</h2>
+<button onclick="viewCart()">View Cart</button>
+<ul id="cartList"></ul>
+
+    <h2>Orders</h2>
+<button onclick="placeOrder()">
+    Place Order
+</button>
+
+<button onclick="viewOrders()">
+    View Orders
+</button>
+
+    <script src="app.js"></script>
+</body>
+</html>
